@@ -1,4 +1,5 @@
 # Vynqe Enterprise Decision Continuity Platform
+live url : https://vynqe-end-client-dashboard.vercel.app/
 
 Vynqe is a browser-based enterprise dashboard prototype for reviewing decision activity, operational signals, context data, workflow continuity, and product stability. It presents a consistent workspace for operational teams to inspect decision records and trace them through a mock lifecycle.
 
